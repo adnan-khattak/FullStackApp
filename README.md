@@ -6,9 +6,9 @@ This is a full-stack authentication app with **Expo frontend** and **Node/Expres
 
 ## 🚀 Project Structure
 
-my-fullstack-project/
-├─ app/ ← Expo frontend
-├─ server/ ← Node/Express backend
+- my-fullstack-project/
+- ├─ app/ ← Expo frontend
+- ├─ server/ ← Node/Express backend
 
 
 ---
@@ -39,13 +39,3 @@ cp .env.example .env      # then fill BASE_URL
 npm start
 
 Use Expo Go or emulator to run the app
-
-Features
-
-User signup & login
-
-JWT authentication
-
-Protected profile route
-
-AsyncStorage token management in frontend
