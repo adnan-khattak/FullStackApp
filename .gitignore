@@ -1,0 +1,15 @@
+# Node
+node_modules/
+.env
+*.log
+
+# Expo / React Native
+.expo/
+.expo-shared/
+app/node_modules/
+app/.expo/
+app/.vscode/
+
+# Build / cache
+dist/
+build/
