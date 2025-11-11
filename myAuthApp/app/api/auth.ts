@@ -1,7 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import axios from 'axios';
+const BASE_URL = process.env.BASE_URL;
 
-const BASE_URL = 'http://192.168.1.6:5000/api/auth'; // replace with your PC's local IP
+// const BASE_URL = 'http://192.168.1.6:5000/api/auth'; // replace with your PC's local IP
 
 export const signup = async (name: string, email: string, password: string) => {
   const res = await axios.post(`${BASE_URL}/signup`, { name, email, password });
